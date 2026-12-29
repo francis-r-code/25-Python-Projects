@@ -1,6 +1,6 @@
 # House Price Predictor
 
-A program written in Python to learn further understand Scikit-Learn and training models with multiple features. Dataset
+A program written in Python to learn and further understand Scikit-Learn and training models with multiple features. Dataset
 obtained [here](https://github.com/ywchiu/riii/blob/master/data/house-prices.csv).
 
 ## 🎯 Objective
