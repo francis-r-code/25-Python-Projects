@@ -1,4 +1,4 @@
-# 💻 50 Python Projects
+# 💻 25 Python Projects
 
 **Objective:** Complete at least one small Python project a week until 50 projects are completed total.
 
